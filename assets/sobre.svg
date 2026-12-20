@@ -1,28 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 245" width="100%">
-  <rect x="1" y="1" width="848" height="243" rx="12" fill="#0b0f17" stroke="#262c36" stroke-width="1.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 184" width="100%" height="100%">
+  <defs>
+    <pattern id="aboutGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#a855f7" stroke-width="0.5" opacity="0.06"/>
+    </pattern>
 
-  <!-- Cantoneiras sutis -->
-  <path d="M16 28 L16 16 L28 16" fill="none" stroke="#30363d" stroke-width="1.5"/>
-  <path d="M822 16 L834 16 L834 28" fill="none" stroke="#30363d" stroke-width="1.5"/>
-  <path d="M16 217 L16 229 L28 229" fill="none" stroke="#30363d" stroke-width="1.5"/>
-  <path d="M822 229 L834 229 L834 217" fill="none" stroke="#30363d" stroke-width="1.5"/>
+    <pattern id="aboutScan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" opacity="0.18"/>
+    </pattern>
 
-  <text x="36" y="48" fill="#e6edf3" font-size="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Concluindo o curso técnico em Desenvolvimento de Sistemas, com foco em construir</text>
-  <text x="36" y="72" fill="#e6edf3" font-size="14.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">aplicações web, APIs REST e automações do back-end à interface.</text>
+    <radialGradient id="aboutGlow" cx="10%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#9333ea" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#07060b" stop-opacity="0"/>
+    </radialGradient>
 
-  <line x1="36" y1="96" x2="814" y2="96" stroke="#262c36" stroke-width="1"/>
-  <rect x="36" y="94.5" width="52" height="3" rx="1.5" fill="#a6299d"/>
+    <radialGradient id="aboutGold" cx="92%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#07060b" stop-opacity="0"/>
+    </radialGradient>
 
-  <!-- Lista com losangos -->
-  <text x="36" y="130" fill="#c084fc" font-size="12" font-weight="700" letter-spacing="1.2" font-family="ui-monospace, monospace">◆  AGORA</text>
-  <text x="205" y="130" fill="#e6edf3" font-size="13.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Em busca de estágio ou vaga como Desenvolvedor Júnior</text>
+    <linearGradient id="aboutBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3f2c66"/>
+      <stop offset="50%" stop-color="#221936"/>
+      <stop offset="100%" stop-color="#4a3c1b"/>
+    </linearGradient>
 
-  <text x="36" y="158" fill="#bfb85a" font-size="12" font-weight="700" letter-spacing="1.2" font-family="ui-monospace, monospace">◆  ESTUDO</text>
-  <text x="205" y="158" fill="#e6edf3" font-size="13.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Técnico em Desenvolvimento de Sistemas · Python &amp; Java</text>
+    <linearGradient id="vDivider" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2d2246" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#2d2246" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#2d2246" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#2d2246" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
 
-  <text x="36" y="186" fill="#3fb950" font-size="12" font-weight="700" letter-spacing="1.2" font-family="ui-monospace, monospace">◆  CONSTRUINDO</text>
-  <text x="205" y="186" fill="#e6edf3" font-size="13.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Instituto Hub, APIs com FastAPI e projetos Web Full Stack</text>
+  <style><![CDATA[
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: Consolas, 'SFMono-Regular', Menlo, Monaco, monospace; }
 
-  <text x="36" y="214" fill="#e879f9" font-size="12" font-weight="700" letter-spacing="1.2" font-family="ui-monospace, monospace">◆  FOCO</text>
-  <text x="205" y="214" fill="#e6edf3" font-size="13.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">APIs REST, orientação a objetos, bancos de dados e código limpo</text>
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes edgeGlitch {
+      0%, 90%, 100% { opacity: 0; transform: translateX(0); }
+      91.5% { opacity: 0.85; transform: translateX(-6px); }
+      93% { opacity: 0.5; transform: translateX(4px); }
+    }
+    .dp { animation: dotPulse 2.6s ease-in-out infinite; }
+    .eg { animation: edgeGlitch 5.2s infinite; }
+  ]]></style>
+
+  <!-- Base -->
+  <rect width="900" height="184" rx="14" fill="#07060b"/>
+  <rect width="900" height="184" rx="14" fill="url(#aboutGrid)"/>
+  <rect width="900" height="184" rx="14" fill="url(#aboutGlow)"/>
+  <rect width="900" height="184" rx="14" fill="url(#aboutGold)"/>
+
+  <!-- Left Column: Profile Summary -->
+  <path d="M 46 31 L 47.8 34.8 L 51.5 36.5 L 47.8 38.2 L 46 42 L 44.2 38.2 L 40.5 36.5 L 44.2 34.8 Z" fill="#d4af37"/>
+  <text x="60" y="40" fill="#a855f7" font-size="11.5" font-weight="600" class="mono" letter-spacing="1.8">01 // SOBRE MIM</text>
+
+  <text x="42" y="74" fill="#e4e4e7" font-size="14.5" font-weight="400" class="sans">
+    Desenvolvedor focado na construção de aplicações web modernas,
+  </text>
+  <text x="42" y="96" fill="#e4e4e7" font-size="14.5" font-weight="400" class="sans">
+    APIs REST performáticas e sistemas bem estruturados.
+  </text>
+  <text x="42" y="126" fill="#a1a1aa" font-size="13.5" font-weight="400" class="sans">
+    Forte base com <tspan fill="#f8fafc" font-weight="600">Python (FastAPI)</tspan>, <tspan fill="#f8fafc" font-weight="600">Java (Spring Boot)</tspan> e <tspan fill="#f8fafc" font-weight="600">TypeScript</tspan>.
+  </text>
+
+  <circle cx="46" cy="153" r="2.5" fill="#a855f7"/>
+  <text x="56" y="157" fill="#71717a" font-size="11.5" class="mono">Código limpo, arquitetura escalável e boas práticas de versionamento.</text>
+
+  <!-- Vertical Separator -->
+  <rect x="588" y="24" width="1" height="136" fill="url(#vDivider)"/>
+
+  <!-- Right Column: Metadata Bento Info -->
+  <text x="616" y="44" fill="#71717a" font-size="10" font-weight="600" class="mono" letter-spacing="1.5">ESPECIALIDADE</text>
+  <text x="616" y="62" fill="#f8fafc" font-size="13.5" font-weight="600" class="sans">Back-end &amp; Full-Stack Web</text>
+
+  <text x="616" y="88" fill="#71717a" font-size="10" font-weight="600" class="mono" letter-spacing="1.5">STACK PRINCIPAL</text>
+  <text x="616" y="106" fill="#c084fc" font-size="12.5" font-weight="600" class="mono">FastAPI · Spring Boot · TS</text>
+
+  <text x="616" y="132" fill="#71717a" font-size="10" font-weight="600" class="mono" letter-spacing="1.5">STATUS</text>
+  <circle cx="621" cy="146" r="3" fill="#d4af37" class="dp"/>
+  <text x="631" y="150" fill="#e4e4e7" font-size="12.5" font-weight="500" class="sans">Aberto a novos projetos e desafios</text>
+
+  <!-- Subtle Glitch Edge & Scanlines -->
+  <rect x="210" y="0.75" width="54" height="1.5" fill="#22d3ee" class="eg"/>
+  <rect width="900" height="184" rx="14" fill="url(#aboutScan)"/>
+  <rect x="0.75" y="0.75" width="898.5" height="182.5" rx="14" fill="none" stroke="url(#aboutBorder)" stroke-width="1.5"/>
 </svg>
