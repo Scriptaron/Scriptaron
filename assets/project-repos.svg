@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 215" width="100%" height="100%">
+  <defs>
+    <pattern id="p2Grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#a855f7" stroke-width="0.5" opacity="0.06"/>
+    </pattern>
+    <pattern id="p2Scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" opacity="0.18"/>
+    </pattern>
+    <radialGradient id="p2Glow" cx="85%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#9333ea" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#07060b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="p2Border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4a3c1b"/>
+      <stop offset="55%" stop-color="#221936"/>
+      <stop offset="100%" stop-color="#4c357a"/>
+    </linearGradient>
+    <clipPath id="p2Slice">
+      <rect x="20" y="54" width="290" height="14"/>
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: Consolas, 'SFMono-Regular', Menlo, Monaco, monospace; }
+    @keyframes p2Glitch {
+      0%, 90%, 100% { opacity: 0; transform: translateX(0); }
+      91.5% { opacity: 0.85; transform: translateX(3px); }
+      93% { opacity: 0.6; transform: translateX(-3px); }
+    }
+    .g2 { animation: p2Glitch 5.2s infinite; }
+  ]]></style>
+
+  <!-- Card Base -->
+  <rect width="440" height="215" rx="14" fill="#07060b"/>
+  <rect width="440" height="215" rx="14" fill="url(#p2Grid)"/>
+  <rect width="440" height="215" rx="14" fill="url(#p2Glow)"/>
+
+  <!-- Top Pill & External Icon -->
+  <rect x="26" y="22" width="148" height="22" rx="5" fill="#110e1c" stroke="#362c1e" stroke-width="1"/>
+  <circle cx="38" cy="33" r="2.5" fill="#a855f7"/>
+  <text x="48" y="36.5" fill="#d4af37" font-size="10" font-weight="600" class="mono" letter-spacing="1.1">GITHUB // ARCHIVE</text>
+
+  <path d="M 401 27 H 411 V 37 M 411 27 L 400 38" fill="none" stroke="#a855f7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Title + Subtle Glitch Layer -->
+  <text x="26" y="78" fill="#f8fafc" font-size="22" font-weight="700" class="sans" letter-spacing="-0.3">Todos os Repositórios</text>
+  <text x="26" y="78" fill="#ec4899" font-size="22" font-weight="700" class="sans g2" letter-spacing="-0.3" clip-path="url(#p2Slice)">Todos os Repositórios</text>
+
+  <!-- Description -->
+  <text x="26" y="106" fill="#a1a1aa" font-size="13" class="sans">APIs em Python (FastAPI), sistemas orientados a</text>
+  <text x="26" y="125" fill="#a1a1aa" font-size="13" class="sans">objetos em Java (Spring Boot), TypeScript e</text>
+  <text x="26" y="144" fill="#a1a1aa" font-size="13" class="sans">experimentos em desenvolvimento web.</text>
+
+  <!-- Bottom Tech Pills + Link -->
+  <g class="mono" font-size="10.5" font-weight="500">
+    <rect x="26" y="168" width="74" height="24" rx="5" fill="#100d19" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="38" cy="180" r="2.5" fill="#d4af37"/>
+    <text x="48" y="183.5" fill="#e4e4e7">FastAPI</text>
+
+    <rect x="108" y="168" width="98" height="24" rx="5" fill="#100d19" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="120" cy="180" r="2.5" fill="#a855f7"/>
+    <text x="130" y="183.5" fill="#e4e4e7">Spring Boot</text>
+
+    <rect x="214" y="168" width="92" height="24" rx="5" fill="#100d19" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="226" cy="180" r="2.5" fill="#c084fc"/>
+    <text x="236" y="183.5" fill="#e4e4e7">TypeScript</text>
+  </g>
+
+  <text x="414" y="183.5" fill="#c084fc" font-size="11" font-weight="600" text-anchor="end" class="mono">Explorar -&gt;</text>
+
+  <!-- Edge Glitch & Border -->
+  <rect x="210" y="0.75" width="44" height="1.5" fill="#ec4899" class="g2"/>
+  <rect width="440" height="215" rx="14" fill="url(#p2Scan)"/>
+  <rect x="0.75" y="0.75" width="438.5" height="213.5" rx="14" fill="none" stroke="url(#p2Border)" stroke-width="1.5"/>
+</svg>
