@@ -1,7 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 272 56" width="272" height="56">
-  <rect x="1" y="1" width="270" height="54" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
-  <rect x="12" y="11" width="34" height="34" rx="8" fill="#1b1429" stroke="#a6299d" stroke-opacity="0.5"/>
-  <text x="29" y="33" text-anchor="middle" fill="#c084fc" font-size="14" font-weight="800" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">in</text>
-  <text x="58" y="33" fill="#e6edf3" font-size="14" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">LinkedIn</text>
-  <text x="248" y="33" text-anchor="end" fill="#8b949e" font-size="15" font-family="sans-serif">↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 56" width="268" height="56">
+  <defs>
+    <radialGradient id="glowIn" cx="15%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#9333ea" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#09080f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="borderIn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4c357a"/>
+      <stop offset="55%" stop-color="#231938"/>
+      <stop offset="100%" stop-color="#4a3c1b"/>
+    </linearGradient>
+    <pattern id="scanIn" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <style><![CDATA[
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+    .mono { font-family: Consolas, 'SFMono-Regular', Menlo, Monaco, monospace; }
+    @keyframes microGlitch {
+      0%, 90%, 100% { opacity: 0; transform: translateX(0); }
+      91.5% { opacity: 0.8; transform: translateX(-4px); }
+      93% { opacity: 0.5; transform: translateX(3px); }
+    }
+    .mg { animation: microGlitch 5.2s infinite; }
+  ]]></style>
+
+  <!-- Card Base -->
+  <rect x="0.75" y="0.75" width="266.5" height="54.5" rx="10" fill="#0a0911"/>
+  <rect x="0.75" y="0.75" width="266.5" height="54.5" rx="10" fill="url(#glowIn)"/>
+
+  <!-- Icon Container -->
+  <rect x="12" y="12" width="32" height="32" rx="7" fill="#141024" stroke="#2f234a" stroke-width="1"/>
+  <!-- LinkedIn Vector Mark -->
+  <circle cx="22" cy="22.5" r="1.6" fill="#c084fc"/>
+  <rect x="20.6" y="25.5" width="2.8" height="9" rx="0.5" fill="#c084fc"/>
+  <path d="M 26 25.5 H 28.6 V 26.8 C 29.3 25.8 30.4 25.2 31.8 25.2 C 34.2 25.2 35.5 26.8 35.5 29.6 V 34.5 H 32.7 V 30 C 32.7 28.5 32.1 27.6 30.8 27.6 C 29.5 27.6 28.8 28.5 28.8 30 V 34.5 H 26 Z" fill="#c084fc"/>
+
+  <!-- Labels -->
+  <text x="56" y="25" fill="#f8fafc" font-size="13.5" font-weight="700" class="sans">LinkedIn</text>
+  <text x="56" y="40" fill="#a1a1aa" font-size="11" class="mono">/in/aaroncauet</text>
+
+  <!-- Arrow -->
+  <path d="M 241 24 L 246 28 L 241 32" fill="none" stroke="#d4af37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Subtle Glitch Edge & Scan -->
+  <rect x="74" y="0.75" width="46" height="1.5" fill="#22d3ee" class="mg"/>
+  <rect x="0.75" y="0.75" width="266.5" height="54.5" rx="10" fill="url(#scanIn)"/>
+  <rect x="0.75" y="0.75" width="266.5" height="54.5" rx="10" fill="none" stroke="url(#borderIn)" stroke-width="1.5"/>
 </svg>
