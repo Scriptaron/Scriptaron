@@ -1,68 +1,189 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 265" width="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="100%" height="100%">
   <defs>
-    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e879f9"/>
-      <stop offset="50%" stop-color="#a6299d"/>
-      <stop offset="100%" stop-color="#bfb85a"/>
+    <!-- Subtle Architectural Grid -->
+    <pattern id="fineGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#a855f7" stroke-width="0.5" opacity="0.09"/>
+    </pattern>
+
+    <!-- Ultra-fine CRT Micro Scanlines -->
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" opacity="0.24"/>
+    </pattern>
+
+    <!-- Layered Atmospheric Lighting -->
+    <radialGradient id="violetBloom" cx="82%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#9333ea" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#581c87" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#07060b" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="goldWhisper" cx="12%" cy="88%" r="42%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#07060b" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37"/>
+      <stop offset="55%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#9333ea" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="glowPurple" cx="20%" cy="30%" r="60%">
-      <stop offset="0%" stop-color="#a6299d" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#0b0f17" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowGold" cx="85%" cy="80%" r="55%">
-      <stop offset="0%" stop-color="#bfb85a" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#0b0f17" stop-opacity="0"/>
-    </radialGradient>
+
+    <linearGradient id="starGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e9d5ff"/>
+      <stop offset="45%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#d4af37"/>
+    </linearGradient>
+
+    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3f2c66"/>
+      <stop offset="50%" stop-color="#221936"/>
+      <stop offset="100%" stop-color="#4a3c1b"/>
+    </linearGradient>
+
+    <!-- Soft Glow -->
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Horizontal Slice ClipPaths for Real Glitch Tear -->
+    <clipPath id="sliceTop">
+      <rect x="40" y="76" width="520" height="24"/>
+    </clipPath>
+    <clipPath id="sliceMid">
+      <rect x="40" y="100" width="520" height="14"/>
+    </clipPath>
+    <clipPath id="sliceBot">
+      <rect x="40" y="114" width="520" height="32"/>
+    </clipPath>
   </defs>
 
-  <rect x="1" y="1" width="848" height="263" rx="16" fill="#0b0f17" stroke="#262c36" stroke-width="1.5"/>
-  <rect x="1" y="1" width="848" height="263" rx="16" fill="url(#glowPurple)"/>
-  <rect x="1" y="1" width="848" height="263" rx="16" fill="url(#glowGold)"/>
+  <style><![CDATA[
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: Consolas, 'SFMono-Regular', Menlo, Monaco, monospace; }
 
-  <!-- Status superior -->
-  <circle cx="42" cy="40" r="4" fill="#3fb950"/>
-  <text x="54" y="44" fill="#8b949e" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">~/scriptaron · online · Brasil</text>
+    @keyframes glitchSliceA {
+      0%, 89%, 100% { transform: translate(0, 0); opacity: 0; }
+      90% { transform: translate(-5px, 0); opacity: 0.9; }
+      91.5% { transform: translate(3px, 0); opacity: 0.75; }
+      93% { transform: translate(-2px, 0); opacity: 0.5; }
+      94.5% { transform: translate(0, 0); opacity: 0; }
+    }
 
-  <!-- Nome com gradiente -->
-  <text x="36" y="102" fill="url(#titleGrad)" font-size="40" font-weight="800" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Aaron Manzone</text>
-  <rect x="36" y="114" width="135" height="3" rx="1.5" fill="#a6299d"/>
-  <rect x="179" y="114" width="75" height="3" rx="1.5" fill="#bfb85a"/>
+    @keyframes glitchSliceB {
+      0%, 89%, 100% { transform: translate(0, 0); opacity: 0; }
+      90% { transform: translate(5px, 0); opacity: 0.9; }
+      91.5% { transform: translate(-4px, 0); opacity: 0.75; }
+      93% { transform: translate(2px, 0); opacity: 0.5; }
+      94.5% { transform: translate(0, 0); opacity: 0; }
+    }
 
-  <!-- Subtitulo -->
-  <text x="36" y="146" fill="#c084fc" font-size="11" font-weight="600" letter-spacing="1.4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">DESENVOLVIMENTO DE SISTEMAS · PYTHON · JAVA</text>
+    @keyframes glitchTearLine {
+      0%, 89%, 95%, 100% { opacity: 0; transform: translateX(0); }
+      90.5% { opacity: 0.9; transform: translateX(-12px); }
+      92.5% { opacity: 0.6; transform: translateX(10px); }
+    }
 
-  <!-- Linha terminal -->
-  <text x="36" y="182" fill="#bfb85a" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">&gt;</text>
-  <text x="52" y="182" fill="#e6edf3" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">open_to_work = True</text>
+    @keyframes emblemGlitch {
+      0%, 89%, 94%, 100% { transform: translate(0, 0); opacity: 0; }
+      90.5% { transform: translate(-4px, 1px); opacity: 0.75; }
+      92% { transform: translate(3px, -1px); opacity: 0.55; }
+    }
 
-  <!-- Tags inferiores -->
-  <text x="36" y="226" fill="#6e7681" font-size="10.5" letter-spacing="1.8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">PYTHON · JAVA · JAVASCRIPT · FASTAPI · GIT</text>
+    @keyframes statusPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
 
-  <!-- Janela de codigo direita -->
-  <rect x="442" y="32" width="374" height="200" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
-  <path d="M442 42 Q442 32 452 32 L806 32 Q816 32 816 42 L816 60 L442 60 Z" fill="#161b22"/>
-  <line x1="442" y1="60" x2="816" y2="60" stroke="#262c36" stroke-width="1"/>
-  <circle cx="460" cy="46" r="5" fill="#ff5f56"/>
-  <circle cx="477" cy="46" r="5" fill="#ffbd2e"/>
-  <circle cx="494" cy="46" r="5" fill="#27c93f"/>
-  <text x="629" y="50" text-anchor="middle" fill="#8b949e" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">aaron.py</text>
+    .sl-a { animation: glitchSliceA 5.2s infinite; }
+    .sl-b { animation: glitchSliceB 5.2s infinite; }
+    .tear { animation: glitchTearLine 5.2s infinite; }
+    .emb-g { animation: emblemGlitch 5.2s infinite; }
+    .pulse { animation: statusPulse 2.6s ease-in-out infinite; }
+  ]]></style>
 
-  <!-- Codigo Python -->
-  <text x="456" y="86" fill="#484f58" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1</text>
-  <text x="476" y="86" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">aaron = {</text>
+  <!-- Deep Obsidian Base + Lighting -->
+  <rect width="900" height="240" rx="14" fill="#07060b"/>
+  <rect width="900" height="240" rx="14" fill="url(#fineGrid)"/>
+  <rect width="900" height="240" rx="14" fill="url(#violetBloom)"/>
+  <rect width="900" height="240" rx="14" fill="url(#goldWhisper)"/>
 
-  <text x="456" y="109" fill="#484f58" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2</text>
-  <text x="490" y="109" fill="#c084fc" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">"curso"<tspan fill="#e6edf3">: </tspan><tspan fill="#a5d6ff">"Des. de Sistemas"</tspan><tspan fill="#e6edf3">,</tspan></text>
+  <!-- Top Minimalist Accent Bar -->
+  <rect x="52" y="34" width="180" height="1.5" fill="url(#accentGrad)"/>
 
-  <text x="456" y="132" fill="#484f58" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">3</text>
-  <text x="490" y="132" fill="#c084fc" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">"stack"<tspan fill="#e6edf3">: [</tspan><tspan fill="#a5d6ff">"Python"</tspan><tspan fill="#e6edf3">, </tspan><tspan fill="#a5d6ff">"Java"</tspan><tspan fill="#e6edf3">, </tspan><tspan fill="#a5d6ff">"JS"</tspan><tspan fill="#e6edf3">],</tspan></text>
+  <!-- Left Content: Role Badge -->
+  <rect x="52" y="48" width="278" height="24" rx="5" fill="#110e1c" stroke="#2d2246" stroke-width="1"/>
+  <circle cx="66" cy="60" r="3" fill="#d4af37" class="pulse"/>
+  <text x="78" y="64" fill="#d4d4d8" font-size="11" font-weight="600" class="mono" letter-spacing="1.4">SCRIPTARON <tspan fill="#52525b">//</tspan> <tspan fill="#c084fc">DEVELOPER</tspan></text>
 
-  <text x="456" y="155" fill="#484f58" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">4</text>
-  <text x="490" y="155" fill="#c084fc" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">"foco"<tspan fill="#e6edf3">: [</tspan><tspan fill="#a5d6ff">"APIs"</tspan><tspan fill="#e6edf3">, </tspan><tspan fill="#a5d6ff">"Web"</tspan><tspan fill="#e6edf3">, </tspan><tspan fill="#a5d6ff">"Automação"</tspan><tspan fill="#e6edf3">],</tspan></text>
+  <!-- Main Name (Base Clean Layer) -->
+  <text x="52" y="124" fill="#f8fafc" font-size="48" font-weight="800" class="sans" letter-spacing="-0.8">Aaron Manzone</text>
 
-  <text x="456" y="178" fill="#484f58" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">5</text>
-  <text x="490" y="178" fill="#c084fc" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">"meta"<tspan fill="#e6edf3">: </tspan><tspan fill="#bfb85a">"Estágio / Dev Júnior"</tspan></text>
+  <!-- Main Name (Sliced Chromatic Glitch Overlays) -->
+  <text x="52" y="124" fill="#22d3ee" font-size="48" font-weight="800" class="sans sl-a" letter-spacing="-0.8" clip-path="url(#sliceMid)">Aaron Manzone</text>
+  <text x="52" y="124" fill="#ec4899" font-size="48" font-weight="800" class="sans sl-b" letter-spacing="-0.8" clip-path="url(#sliceTop)">Aaron Manzone</text>
+  <text x="52" y="124" fill="#a855f7" font-size="48" font-weight="800" class="sans sl-a" letter-spacing="-0.8" clip-path="url(#sliceBot)">Aaron Manzone</text>
 
-  <text x="456" y="201" fill="#484f58" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">6</text>
-  <text x="476" y="201" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">}</text>
+  <!-- Micro Signal Tear Across Title -->
+  <rect x="48" y="108" width="320" height="1.5" fill="#07060b" class="tear"/>
+  <rect x="120" y="100" width="90" height="1" fill="#22d3ee" class="tear"/>
+
+  <!-- Concise Professional Bio Line -->
+  <text x="54" y="156" fill="#a1a1aa" font-size="15" font-weight="400" class="sans">
+    Construindo aplicações web modernas, APIs REST e sistemas escaláveis.
+  </text>
+
+  <!-- Tech Stack Pills -->
+  <g class="mono" font-size="11.5" font-weight="500">
+    <rect x="52" y="176" width="152" height="28" rx="6" fill="#100d19" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="67" cy="190" r="3" fill="#d4af37"/>
+    <text x="79" y="194" fill="#e4e4e7">Python · FastAPI</text>
+
+    <rect x="214" y="176" width="168" height="28" rx="6" fill="#100d19" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="229" cy="190" r="3" fill="#a855f7"/>
+    <text x="241" y="194" fill="#e4e4e7">Java · Spring Boot</text>
+
+    <rect x="392" y="176" width="112" height="28" rx="6" fill="#100d19" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="407" cy="190" r="3" fill="#c084fc"/>
+    <text x="419" y="194" fill="#e4e4e7">TypeScript</text>
+  </g>
+
+  <!-- Right Side: Precision Geometric Tech Emblem -->
+  <g transform="translate(748, 120)">
+    <line x1="-94" y1="0" x2="-74" y2="0" stroke="#3b2d5e" stroke-width="1"/>
+    <line x1="74" y1="0" x2="94" y2="0" stroke="#3b2d5e" stroke-width="1"/>
+    <line x1="0" y1="-94" x2="0" y2="-74" stroke="#3b2d5e" stroke-width="1"/>
+    <line x1="0" y1="74" x2="0" y2="94" stroke="#3b2d5e" stroke-width="1"/>
+
+    <g>
+      <circle cx="0" cy="0" r="72" fill="none" stroke="#3f2c66" stroke-width="1.2" stroke-dasharray="48 16 10 16"/>
+      <circle cx="72" cy="0" r="2.5" fill="#d4af37"/>
+      <circle cx="-72" cy="0" r="2" fill="#a855f7"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="36s" repeatCount="indefinite"/>
+    </g>
+
+    <g>
+      <circle cx="0" cy="0" r="54" fill="none" stroke="#a855f7" stroke-width="1" opacity="0.45" stroke-dasharray="4 7"/>
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="24s" repeatCount="indefinite"/>
+    </g>
+
+    <circle cx="0" cy="0" r="38" fill="#0d0a16" fill-opacity="0.7" stroke="#d4af37" stroke-width="0.9" opacity="0.65"/>
+
+    <path d="M 0 -27 Q 2.5 -2.5 27 0 Q 2.5 2.5 0 27 Q -2.5 2.5 -27 0 Q -2.5 -2.5 0 -27 Z"
+          fill="none" stroke="#22d3ee" stroke-width="1.5" class="emb-g"/>
+
+    <path d="M 0 -27 Q 2.5 -2.5 27 0 Q 2.5 2.5 0 27 Q -2.5 2.5 -27 0 Q -2.5 -2.5 0 -27 Z"
+          fill="url(#starGrad)" filter="url(#softGlow)"/>
+    <circle cx="0" cy="0" r="3" fill="#ffffff"/>
+
+    <rect x="-82" y="-18" width="24" height="1.5" fill="#22d3ee" class="tear"/>
+    <rect x="58" y="22" width="28" height="1.5" fill="#ec4899" class="tear"/>
+  </g>
+
+  <!-- Subtle Scanline Overlay & Crisp Gradient Border -->
+  <rect width="900" height="240" rx="14" fill="url(#scan)"/>
+  <rect x="0.75" y="0.75" width="898.5" height="238.5" rx="14" fill="none" stroke="url(#cardBorder)" stroke-width="1.5"/>
 </svg>
