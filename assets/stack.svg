@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 248" width="100%" height="100%">
+  <defs>
+    <pattern id="stGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#a855f7" stroke-width="0.5" opacity="0.06"/>
+    </pattern>
+
+    <pattern id="stScan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" opacity="0.18"/>
+    </pattern>
+
+    <radialGradient id="stGlowV" cx="15%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#9333ea" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#07060b" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="stGlowG" cx="88%" cy="15%" r="50%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#07060b" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="stBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3f2c66"/>
+      <stop offset="50%" stop-color="#221936"/>
+      <stop offset="100%" stop-color="#4a3c1b"/>
+    </linearGradient>
+  </defs>
+
+  <style><![CDATA[
+    .mono { font-family: Consolas, 'SFMono-Regular', Menlo, Monaco, monospace; }
+    @keyframes stGlitch {
+      0%, 90%, 100% { opacity: 0; transform: translateX(0); }
+      91.5% { opacity: 0.85; transform: translateX(-5px); }
+      93% { opacity: 0.5; transform: translateX(4px); }
+    }
+    .sg { animation: stGlitch 5.2s infinite; }
+  ]]></style>
+
+  <!-- Base -->
+  <rect width="900" height="248" rx="14" fill="#07060b"/>
+  <rect width="900" height="248" rx="14" fill="url(#stGrid)"/>
+  <rect width="900" height="248" rx="14" fill="url(#stGlowV)"/>
+  <rect width="900" height="248" rx="14" fill="url(#stGlowG)"/>
+
+  <!-- Section Header -->
+  <path d="M 42 27 L 43.8 30.8 L 47.5 32.5 L 43.8 34.2 L 42 38 L 40.2 34.2 L 36.5 32.5 L 40.2 30.8 Z" fill="#d4af37"/>
+  <text x="56" y="36" fill="#a855f7" font-size="11.5" font-weight="600" class="mono" letter-spacing="1.8">03 // STACK TÉCNICA</text>
+  <text x="864" y="36" fill="#71717a" font-size="10.5" text-anchor="end" class="mono" letter-spacing="1.2">CORE TECHNOLOGIES</text>
+
+  <!-- Bento Sub-Card 1: Linguagens (Top-Left) -->
+  <rect x="36" y="54" width="406" height="78" rx="10" fill="#0c0a14" stroke="#261d3d" stroke-width="1"/>
+  <text x="52" y="76" fill="#d4af37" font-size="10.5" font-weight="700" class="mono" letter-spacing="1.3">LINGUAGENS</text>
+  <g class="mono" font-size="10.5" font-weight="500">
+    <rect x="52" y="90" width="72" height="24" rx="5" fill="#120f1e" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="64" cy="102" r="2.5" fill="#d4af37"/>
+    <text x="74" y="105.5" fill="#e4e4e7">Python</text>
+
+    <rect x="132" y="90" width="58" height="24" rx="5" fill="#120f1e" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="144" cy="102" r="2.5" fill="#a855f7"/>
+    <text x="154" y="105.5" fill="#e4e4e7">Java</text>
+
+    <rect x="198" y="90" width="98" height="24" rx="5" fill="#120f1e" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="210" cy="102" r="2.5" fill="#c084fc"/>
+    <text x="220" y="105.5" fill="#e4e4e7">TypeScript</text>
+
+    <rect x="304" y="90" width="98" height="24" rx="5" fill="#120f1e" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="316" cy="102" r="2.5" fill="#d4af37"/>
+    <text x="326" y="105.5" fill="#e4e4e7">JavaScript</text>
+  </g>
+
+  <!-- Bento Sub-Card 2: Front-end & CMS (Top-Right) -->
+  <rect x="458" y="54" width="406" height="78" rx="10" fill="#0c0a14" stroke="#261d3d" stroke-width="1"/>
+  <text x="474" y="76" fill="#c084fc" font-size="10.5" font-weight="700" class="mono" letter-spacing="1.3">FRONT-END &amp; CMS</text>
+  <g class="mono" font-size="10.5" font-weight="500">
+    <rect x="474" y="90" width="66" height="24" rx="5" fill="#120f1e" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="486" cy="102" r="2.5" fill="#d4af37"/>
+    <text x="496" y="105.5" fill="#e4e4e7">Astro</text>
+
+    <rect x="546" y="90" width="86" height="24" rx="5" fill="#120f1e" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="558" cy="102" r="2.5" fill="#a855f7"/>
+    <text x="568" y="105.5" fill="#e4e4e7">Tailwind</text>
+
+    <rect x="638" y="90" width="72" height="24" rx="5" fill="#120f1e" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="650" cy="102" r="2.5" fill="#c084fc"/>
+    <text x="660" y="105.5" fill="#e4e4e7">Sanity</text>
+
+    <rect x="716" y="90" width="66" height="24" rx="5" fill="#120f1e" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="728" cy="102" r="2.5" fill="#d4af37"/>
+    <text x="738" y="105.5" fill="#e4e4e7">HTML5</text>
+
+    <rect x="788" y="90" width="58" height="24" rx="5" fill="#120f1e" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="800" cy="102" r="2.5" fill="#a855f7"/>
+    <text x="810" y="105.5" fill="#e4e4e7">CSS3</text>
+  </g>
+
+  <!-- Bento Sub-Card 3: Back-end & APIs (Bottom-Left) -->
+  <rect x="36" y="144" width="406" height="78" rx="10" fill="#0c0a14" stroke="#261d3d" stroke-width="1"/>
+  <text x="52" y="166" fill="#c084fc" font-size="10.5" font-weight="700" class="mono" letter-spacing="1.3">BACK-END &amp; APIS</text>
+  <g class="mono" font-size="10.5" font-weight="500">
+    <rect x="52" y="180" width="80" height="24" rx="5" fill="#120f1e" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="64" cy="192" r="2.5" fill="#d4af37"/>
+    <text x="74" y="195.5" fill="#e4e4e7">FastAPI</text>
+
+    <rect x="140" y="180" width="108" height="24" rx="5" fill="#120f1e" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="152" cy="192" r="2.5" fill="#a855f7"/>
+    <text x="162" y="195.5" fill="#e4e4e7">Spring Boot</text>
+
+    <rect x="256" y="180" width="94" height="24" rx="5" fill="#120f1e" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="268" cy="192" r="2.5" fill="#c084fc"/>
+    <text x="278" y="195.5" fill="#e4e4e7">APIs REST</text>
+  </g>
+
+  <!-- Bento Sub-Card 4: Testes & Ferramentas (Bottom-Right) -->
+  <rect x="458" y="144" width="406" height="78" rx="10" fill="#0c0a14" stroke="#261d3d" stroke-width="1"/>
+  <text x="474" y="166" fill="#d4af37" font-size="10.5" font-weight="700" class="mono" letter-spacing="1.3">TESTES &amp; FERRAMENTAS</text>
+  <g class="mono" font-size="10.5" font-weight="500">
+    <rect x="474" y="180" width="98" height="24" rx="5" fill="#120f1e" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="486" cy="192" r="2.5" fill="#d4af37"/>
+    <text x="496" y="195.5" fill="#e4e4e7">Playwright</text>
+
+    <rect x="580" y="180" width="54" height="24" rx="5" fill="#120f1e" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="592" cy="192" r="2.5" fill="#a855f7"/>
+    <text x="602" y="195.5" fill="#e4e4e7">Git</text>
+
+    <rect x="642" y="180" width="74" height="24" rx="5" fill="#120f1e" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="654" cy="192" r="2.5" fill="#c084fc"/>
+    <text x="664" y="195.5" fill="#e4e4e7">GitHub</text>
+
+    <rect x="724" y="180" width="80" height="24" rx="5" fill="#120f1e" stroke="#2c2244" stroke-width="1"/>
+    <circle cx="736" cy="192" r="2.5" fill="#d4af37"/>
+    <text x="746" y="195.5" fill="#e4e4e7">VS Code</text>
+  </g>
+
+  <!-- Subtle Glitch Edge & Scanlines -->
+  <rect x="380" y="0.75" width="56" height="1.5" fill="#22d3ee" class="sg"/>
+  <rect width="900" height="248" rx="14" fill="url(#stScan)"/>
+  <rect x="0.75" y="0.75" width="898.5" height="246.5" rx="14" fill="none" stroke="url(#stBorder)" stroke-width="1.5"/>
+</svg>
