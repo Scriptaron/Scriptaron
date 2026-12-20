@@ -50,12 +50,13 @@
 
 ### `03 / Stack técnica`
 
-| Área | Tecnologias e Ferramentas |
-| :--- | :--- |
-| **Linguagens** | ![Python](https://img.shields.io/badge/Python-0a0911?style=flat-square&logo=python&logoColor=d4af37) ![Java](https://img.shields.io/badge/Java-0a0911?style=flat-square&logo=openjdk&logoColor=a855f7) ![TypeScript](https://img.shields.io/badge/TypeScript-0a0911?style=flat-square&logo=typescript&logoColor=d4af37) ![JavaScript](https://img.shields.io/badge/JavaScript-0a0911?style=flat-square&logo=javascript&logoColor=a855f7) |
-| **Front-end** | ![TypeScript](https://img.shields.io/badge/TypeScript-0a0911?style=flat-square&logo=typescript&logoColor=d4af37) ![HTML5](https://img.shields.io/badge/HTML5-0a0911?style=flat-square&logo=html5&logoColor=a855f7) ![CSS3](https://img.shields.io/badge/CSS3-0a0911?style=flat-square&logo=css3&logoColor=d4af37) ![JavaScript](https://img.shields.io/badge/JavaScript-0a0911?style=flat-square&logo=javascript&logoColor=a855f7) |
-| **Back-end & APIs** | ![FastAPI](https://img.shields.io/badge/FastAPI-0a0911?style=flat-square&logo=fastapi&logoColor=d4af37) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-0a0911?style=flat-square&logo=springboot&logoColor=a855f7) ![APIs REST](https://img.shields.io/badge/APIs_REST-0a0911?style=flat-square&logo=swagger&logoColor=d4af37) |
-| **Ferramentas** | ![Git](https://img.shields.io/badge/Git-0a0911?style=flat-square&logo=git&logoColor=d4af37) ![GitHub](https://img.shields.io/badge/GitHub-0a0911?style=flat-square&logo=github&logoColor=a855f7) ![VS Code](https://img.shields.io/badge/VS_Code-0a0911?style=flat-square&logo=visualstudiocode&logoColor=d4af37) |
+<p align="center">
+  <img src="./assets/glitch-line.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="Stack Técnica — Aaron Manzone" />
+</p>
 
 <p align="center">
   <img src="./assets/glitch-line.svg" width="100%" alt="" />
