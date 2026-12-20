@@ -3,9 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN"><img src="./assets/btn-linkedin.svg" width="272" alt="LinkedIn" /></a>
-  <a href="mailto:seuemail@exemplo.com"><img src="./assets/btn-email.svg" width="272" alt="E-mail" /></a>
-  <a href="https://SEU-LINK-DO-CURRICULO"><img src="./assets/btn-curriculo.svg" width="272" alt="Currículo PDF" /></a>
+  <a href="https://www.linkedin.com/in/aaroncauet/"><img src="./assets/btn-linkedin.svg" width="272" alt="LinkedIn" /></a>
+  <a href="mailto:aaron.manzone@gmail.com"><img src="./assets/btn-email.svg" width="272" alt="E-mail" /></a>
 </p>
 
 <br>
