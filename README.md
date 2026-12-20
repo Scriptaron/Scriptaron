@@ -21,7 +21,7 @@
 
 ### `02 / Projetos em destaque`
 
-#### 🔹 [Instituto Hub](https://github.com/Scriptaron/instituto_hub)
+#### 🔹 [Instituto Hub](https://instituto-hub.netlify.app/)
 > Aplicação web desenvolvida em JavaScript para centralizar informações, recursos e fluxos digitais do instituto.
 
 `JavaScript` · `HTML5` · `CSS3`  
